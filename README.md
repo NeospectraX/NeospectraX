@@ -37,7 +37,6 @@
 <td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
 <td width="25%" align="center"><strong>857</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
 
