@@ -1,108 +1,171 @@
-<div align="center">
+ <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · neospectrax</sub></p>
-<h1>Ashok siravi</h1>
-<h2>Backend or systems engineer</h2>
-<p>Cybersecurity Learner | Exploring Ethical Hacking | Web &amp; Network Security Enthusiast|Learning web vulnerabilities,CTF challenges &amp; penetration testing|</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="assets/neospectrax-banner.png" width="100%" alt="NEOSPECTRAX Cybersecurity Banner" />
 
-<p><a href="https://github.com/neospectrax">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/123103038?u=66d422175c5b29410217d55706165d5d3f90a5ee&amp;v=4" width="180" alt="Ashok siravi GitHub avatar" />
-</td>
-</tr>
-</table>
+# <span style="color:#ff263b">NEOSPECTRA</span>X
+
+### CYBERSECURITY · VAPT · RED TEAM
+
+**Ashok Siravi | Cybersecurity Practitioner**
+
+[GitHub](https://github.com/neospectrax) · [TryHackMe](https://tryhackme.com/p/siraviashok4721)
+
+`VAPT` `WEB SECURITY` `NETWORK SECURITY` `CLOUD SECURITY` `RED TEAM`
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
+## `01 // SYSTEM_IDENTITY`
+
+```bash
+$ whoami
+
+Ashok Siravi (NeospectraX)
+
+$ cat mission.txt
+
+Learning offensive security.
+Understanding vulnerabilities.
+Building security tools.
+Practicing real-world attack scenarios.
+Documenting technical research.
+```
+
+Cybersecurity learner focused on practical vulnerability assessment, penetration testing, web application security, network exploitation and cloud security.
+
+**Currently focused on:** VAPT Analyst skills, web application testing, Active Directory and cloud security.
+
+---
+
+## `02 // OPERATIONAL_SIGNALS`
+
+| Signal | Current status |
+|:---|:---|
+| Primary domain | Cybersecurity / VAPT |
+| Programming | Python |
+| Public repositories | 10 |
+| Public stars | 0 |
+| Contributions | 859 |
+| Active contribution days | 72 |
+
+---
+
+## `03 // SELECTED_OPERATIONS`
+
+<table>
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>10 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>857 contributions · 71 active days</p></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<p><sub>Cybersecurity Learner | Exploring Ethical Hacking | Web &amp; Network Security Enthusiast|Learning web vulnerabilities,CTF challenges &amp; penetration testing|</sub></p>
+### [WebSecQuiz Platform](https://github.com/NeospectraX/WebSecQuiz_Platform)
 
-<h2>Proof at a glance</h2>
+Cybersecurity learning platform.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>857</strong><br /><sub>Contributions</sub></td>
-</tr>
-</table>
+- Flask-based architecture
+- Quiz engine
+- CVE knowledge base
+- PostgreSQL
+- Security-focused learning
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Ashok siravi GitHub proof metrics" />
-</picture>
-</p>
+`PYTHON` `FLASK` `POSTGRESQL`
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&repos=neospectrax%2FNeospectraX&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&repos=neospectrax%2FNeospectraX&v=recruiter-projects-1&mode=dark" width="100%" alt="Ashok siravi selected projects" />
-</picture>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/NeospectraX/NeospectraX">NeospectraX</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/NeospectraX/NeospectraX">Read the repository →</a></p>
+<td width="50%" valign="top">
+
+### [NeospectraX](https://github.com/NeospectraX/NeospectraX)
+
+Cybersecurity toolkit and knowledge repository.
+
+- Security research
+- Technical documentation
+- Learning resources
+- Security tooling
+
+`PYTHON` `SECURITY` `RESEARCH`
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
+---
 
-</tr>
-</table>
+## `04 // TECHNICAL_ARSENAL`
 
-<h2>Technical toolkit</h2>
+<div align="center">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Ashok siravi technology stack" />
-</picture>
-</p>
+### Programming & Development
 
-<table width="100%">
-<tr>
-<td width="100%" align="center"><strong>Python</strong><br /><sub>100% of public code</sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=python,bash,flask,postgresql,git,docker" />
 
-<h2>Consistency signal</h2>
+### Operating Systems & Infrastructure
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=neospectrax&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F123103038%3Fu%3D66d422175c5b29410217d55706165d5d3f90a5ee%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Ashok siravi contribution activity" />
-</picture>
-</p>
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,aws,azure,nginx" />
 
-<hr />
+</div>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/neospectrax">GitHub</a></td>
-</tr>
-</table>
+**Security tools**
 
-<p align="center"><sub>Ashok siravi · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+`Burp Suite` · `Nmap` · `Wireshark` · `Nuclei` · `Subfinder` · `httpx` · `Metasploit` · `GVM/OpenVAS`
+
+---
+
+## `05 // ATTACK_SURFACE`
+
+| Domain | Areas of practice |
+|:---|:---|
+| Web Security | SQLi, XSS, IDOR, SSRF, authentication flaws |
+| Network Security | Enumeration, exploitation, pivoting |
+| Active Directory | AD enumeration, attack paths, privilege escalation |
+| Cloud Security | AWS, Azure, cloud attack surfaces |
+| Methodologies | OWASP WSTG, PTES, NIST SP 800-115 |
+| Reporting | VAPT reports, evidence, remediation, retesting |
+
+---
+
+## `06 // GITHUB_TELEMETRY`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=neospectrax&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff263b&icon_color=ff263b&text_color=eeeeee&ring_color=ff263b" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=neospectrax&theme=dark&hide_border=true&background=0D0D0D&ring=FF263B&fire=FF263B&currStreakLabel=FF263B" />
+
+</div>
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=neospectrax&bg_color=0d0d0d&color=eeeeee&line=ff263b&point=ff596b&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## `07 // CURRENT_DIRECTIVE`
+
+```text
+[ACTIVE]
+
+01. Improve practical VAPT capabilities
+02. Practice real-world web vulnerabilities
+03. Strengthen network exploitation skills
+04. Build cybersecurity projects
+05. Develop professional security reports
+
+[STATUS] LEARNING → TESTING → BUILDING → DOCUMENTING
+```
+
+---
+
+<div align="center">
+
+## <span style="color:#ff263b">LET'S BUILD SOMETHING SECURE.</span>
+
+**Recon → Analyze → Exploit → Validate → Report**
+
+Open to cybersecurity internships, VAPT opportunities and meaningful engineering collaborations.
+
+[CONNECT ON GITHUB](https://github.com/neospectrax)
+
+<sub>NEOSPECTRAX · SECURITY RESEARCH · 2026</sub>
+
+</div>
